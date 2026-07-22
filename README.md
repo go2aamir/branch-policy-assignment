@@ -7,3 +7,9 @@ Aamir Rasool
 
 ## Update
 Testing branch protection.
+
+## Branch Protection Rules
+The following branch protection rules have been implemented in this repository:
+
+testing-branch:
+- Require pull request reviews before merging
